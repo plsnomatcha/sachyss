@@ -1,4 +1,4 @@
-  :root { color-scheme: light; box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  :root { color-scheme: light; box-sizing: border-box; padding-bottom: env(safe-area-inset-bottom, 0px); }
   * { box-sizing: border-box; }
   html { scroll-padding-top: env(safe-area-inset-top, 0px); }
   html, body { margin: 0; background: #ffffff; color: #000000; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Inter, Roboto, "Segoe UI", Arial, sans-serif; -webkit-font-smoothing: antialiased; letter-spacing: -.011em; }
@@ -176,7 +176,7 @@
   .mi, .mq, .mrow button { font-size: 13.5px; }
   .who { font-size: 15px; }
   .box { padding-top: 0; }
-  .top { position: sticky; top: 0; z-index: 1; background: #f0f2f5; border: 0; padding: 56px 0 40px 16px; }
+  .top { position: sticky; top: 0; z-index: 1; background: #f0f2f5; border: 0; padding: calc(56px + env(safe-area-inset-top, 0px)) 0 40px 16px; }
   .top .avatar { box-shadow: 0 0 0 3px #f0f2f5; }
   .top .fake { background: transparent; }
   .top { background-size: cover; background-position: center; cursor: pointer; }
